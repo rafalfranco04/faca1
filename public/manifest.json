@@ -1,0 +1,16 @@
+{
+  "short_name": "FocaPOS",
+  "name": "FocaPOS - Sistema POS Multiempresa",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3029/3029373.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/index.html",
+  "background_color": "#0d1117",
+  "theme_color": "#58a6ff",
+  "display": "standalone",
+  "orientation": "portrait"
+}
